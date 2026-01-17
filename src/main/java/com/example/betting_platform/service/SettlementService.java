@@ -24,7 +24,7 @@ public class SettlementService {
         List<Bet> bets = betRepository.findByEventId(outcome.getEventId());
 
         for (Bet bet : bets) {
-            boolean won = bet.getPredictedResult().equals(outcome.getResult());
+            boolean won = bet.getEventWinnerId().equals(outcome.getEventWinnerId());
             double payout = won ? bet.getAmount() * 2 : 0;
 
             BetSettlement settlement = new BetSettlement();

@@ -14,8 +14,8 @@ public class BetRepository {
     private final Map<String, List<Bet>> betsByEvent = new HashMap<>();
 
     public BetRepository() {
-        betsByEvent.put("EVT1", List.of(new Bet("BET1","EVT1", 100, "WIN"),
-                (new Bet("BET2", "EVT1", 50, "LOSE"))));
+        betsByEvent.put("EVT1", List.of(new Bet("BET1","USR1", "EVT1", "EVTMAR1", "EVTWIN1",100),
+                new Bet("BET2","USR2", "EVT1", "EVTMAR1", "EVTWIN2",50)));
     }
 
     public List<Bet> findByEventId(String eventId){

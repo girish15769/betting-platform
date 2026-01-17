@@ -2,7 +2,8 @@ package com.example.betting_platform.domain;
 
 public class EventOutcome {
     private String eventId;
-    private String result;
+    private String eventName;
+    private String eventWinnerId;
 
     public String getEventId() {
         return eventId;
@@ -12,11 +13,11 @@ public class EventOutcome {
         this.eventId = eventId;
     }
 
-    public String getResult() {
-        return result;
+    public String getEventWinnerId() {
+        return eventWinnerId;
     }
 
-    public void setResult(String result) {
-        this.result = result;
+    public void setEventWinnerId(String eventWinnerId) {
+        this.eventWinnerId = eventWinnerId;
     }
 }
